@@ -99,7 +99,7 @@
       .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then(function (posts) {
         blog.innerHTML = '';
-        posts.forEach(function (p) {
+        posts.slice(0, +perPage).forEach(function (p) {
           var card = el('article', 'card post');
           var media = p._embedded && p._embedded['wp:featuredmedia'] && p._embedded['wp:featuredmedia'][0];
           var sizes = (media && media.media_details && media.media_details.sizes) || {};
