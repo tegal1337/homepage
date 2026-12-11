@@ -322,3 +322,11 @@ details p { color: var(--dim); margin: 10px 0 0 34px; font-size: .9rem; max-widt
 .ls-out span { color: var(--text); }
 .ls-out span::after { content: "/"; color: var(--faint); }
 [data-theme="light"] img.dark-logo { background: #111615; padding: 5px; }
+
+/* section learning path */
+.learn-card { color: var(--text); transition: border-color .2s, transform .2s; }
+.learn-card:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-2px); }
+.learn-card h3 { color: var(--strong); }
+.learn-term { margin-top: 18px; }
+.learn-term .term-body { font-size: .88rem; }
+.learn-term .prompt a { color: var(--accent); margin-right: 10px; }
