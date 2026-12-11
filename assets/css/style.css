@@ -330,3 +330,5 @@ details p { color: var(--dim); margin: 10px 0 0 34px; font-size: .9rem; max-widt
 .learn-term { margin-top: 18px; }
 .learn-term .term-body { font-size: .88rem; }
 .learn-term .prompt a { color: var(--accent); margin-right: 10px; }
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

@@ -16,7 +16,7 @@
           ic.innerHTML = ''; ic.appendChild(im);
         }
       }).catch(function () {});
-    fetch('https://discord.com/api/guilds/' + dc.dataset.guild + '/widget.json')
+    fetch('https://discord.com/api/guilds/' + dc.dataset.guild + '/widget.json', { cache: 'no-store' })
       .then(function (r) { return r.json(); }).then(function (w) {
         var box = k('avatars'); box.innerHTML = '';
         var ms = w.members || [], max = 14;
