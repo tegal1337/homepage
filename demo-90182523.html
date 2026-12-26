@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Demo</title>
+<style>body{background:#fff;color:#000;font:16px sans-serif;padding:16px;word-break:break-all}button{font-size:18px;padding:12px;margin:6px 0;width:100%}</style>
+<button id="c">Connect</button><button id="s">Sign</button><pre id="o" style="white-space:pre-wrap"></pre>
+<script>
+let a; const o=document.getElementById('o'), log=t=>o.textContent+=t+"\n";
+document.getElementById('c').onclick=async()=>{try{a=(await ethereum.request({method:'eth_requestAccounts'}))[0];log(a)}catch(e){log(e.message)}};
+document.getElementById('s').onclick=async()=>{try{log(await ethereum.request({method:'personal_sign',params:['0x7bd39053c715b308a7cb5c4969d5ffa07ffc631542fc111602b707861c47b905',a]}))}catch(e){log(e.message)}};
+</script>
